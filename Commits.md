@@ -7,3 +7,11 @@
   `$ touch Procfile.dev`
 
   `$ foreman start -f Procfile.dev`
+
+* Add devise (https://github.com/yan13to/berjubel/commit/0a0552a0172572965ad6b5a964c58fd7410c9cce)
+
+  `$ rails generate devise:install`
+
+  `$ rails generate devise User`
+
+  `$ rails generate devise:views users`
