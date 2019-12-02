@@ -15,3 +15,13 @@
   `$ rails generate devise User`
 
   `$ rails generate devise:views users`
+
+* Add react-rails (https://github.com/yan13to/berjubel/commit/93278f55d571dc3373e11345e65357810b62a8a3)
+
+   `$ bundle install`
+
+   `$ rails webpacker:install`
+
+   `$ rails webpacker:install:react`
+
+   `$ rails generate react:install`
