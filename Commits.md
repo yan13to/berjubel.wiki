@@ -25,3 +25,5 @@
    `$ rails webpacker:install:react`
 
    `$ rails generate react:install`
+
+* Simple reactjs popover with bootstrap dropdown (https://github.com/yan13to/berjubel/commit/e398c6461c4375cf80e6b280936946747e8c2bc6)
