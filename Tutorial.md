@@ -27,3 +27,9 @@
    `$ rails generate react:install`
 
 * Simple reactjs popover with bootstrap dropdown (https://github.com/yan13to/berjubel/commit/e398c6461c4375cf80e6b280936946747e8c2bc6)
+
+* Add react-window and react-window-infinite-loader (https://github.com/yan13to/berjubel/commit/70788ba9752e7178de78ebbd92ff3cd8153c96c3)
+
+   `$ yarn add react-window`
+
+   `$ yarn add react-window-infinite-loader`
