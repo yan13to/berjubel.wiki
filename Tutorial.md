@@ -33,3 +33,5 @@
    `$ yarn add react-window`
 
    `$ yarn add react-window-infinite-loader`
+
+* Add google material-icons (https://github.com/yan13to/berjubel/commit/3f082cbefbe0aadb9270e9039f6d697c239c44b5)
